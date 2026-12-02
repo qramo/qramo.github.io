@@ -1,10 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
+import { getSortedPublications, formatYearMonth } from '../data/research';
 
 const works = (await getCollection('works', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
 );
+const recentPublications = getSortedPublications().slice(0, 3);
 ---
 
 <Layout title="qramo のプロフィール">
@@ -29,8 +31,28 @@ const works = (await getCollection('works', ({ data }) => !data.draft)).sort(
     </p>
   </section>
 
+  {recentPublications.length > 0 && (
+    <section class="home-section">
+      <h2>Research</h2>
+      <ul class="research-list">
+        {recentPublications.map((pub) => (
+          <li>
+            <div class="research-title">{pub.title}</div>
+            <p class="research-meta">
+              {pub.venue} ({formatYearMonth(pub.date)})
+              {pub.awards && pub.awards.length > 0 && (
+                <span class="research-award"> — {pub.awards.join(' / ')}</span>
+              )}
+            </p>
+          </li>
+        ))}
+      </ul>
+      <p><a href="/research/">すべての Research を見る &rarr;</a></p>
+    </section>
+  )}
+
   {works.length > 0 && (
-    <section>
+    <section class="home-section">
       <h2>Works</h2>
       <ul class="work-list">
         {works.map((work) => (
@@ -46,6 +68,11 @@ const works = (await getCollection('works', ({ data }) => !data.draft)).sort(
 </Layout>
 
 <style>
+  .home-section {
+    margin-top: 2.5rem;
+  }
+
+  .research-list,
   .work-list {
     list-style: none;
     padding: 0;
@@ -54,8 +81,19 @@ const works = (await getCollection('works', ({ data }) => !data.draft)).sort(
     gap: 1.25rem;
   }
 
+  .research-title {
+    font-weight: 600;
+    line-height: 1.45;
+  }
+
+  .research-meta,
   .work-list li p {
     margin: 0.25rem 0 0;
     color: var(--color-muted);
+    font-size: 0.92rem;
+  }
+
+  .research-award {
+    color: var(--color-accent);
   }
 </style>

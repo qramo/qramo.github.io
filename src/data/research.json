@@ -1,0 +1,128 @@
+{
+  "researchmapUrl": "https://researchmap.jp/qramo",
+  "publications": [
+    {
+      "title": "育てたパーソナルAIエージェントとINTERACTION 2026を歩いた実践報告",
+      "authors": ["倉本 大資", "田中 祐玖", "畑田 裕二", "苗村 健"],
+      "venue": "電子情報通信学会 メディアエクスペリエンス・バーチャル環境基礎研究会 (MVE)",
+      "date": "2026-06-25",
+      "pages": "MVE2026-3",
+      "type": "domestic",
+      "awards": ["MVE賞"],
+      "url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=de761ae61d8967c21da6d2e31efd1ef5a067973c9fb3be65e6fbc8f78eae739c&tgid=IEICE-MVE"
+    },
+    {
+      "title": "LeVITable: 空中立体結像システムにおけるライティングインタラクション",
+      "authors": ["明石 穏紀", "倉本 大資", "韓 燦教", "苗村 健"],
+      "venue": "インタラクション2026",
+      "date": "2026-03",
+      "type": "domestic",
+      "awards": [
+        "インタラクティブ発表賞 (PC推薦)",
+        "インタラクティブ発表賞 (一般投票)"
+      ]
+    },
+    {
+      "title": "テーブルトップ空中像システム上の鏡面配置による視域制御の基礎検討",
+      "authors": ["京野 美咲", "明石 穏紀", "倉本 大資", "韓 燦教", "苗村 健"],
+      "venue": "映像情報メディア学会2025冬季大会",
+      "date": "2025-12",
+      "pages": "21C-3",
+      "type": "domestic"
+    },
+    {
+      "title": "リアルとバーチャルの体験を繋ぐ子ども向けワークショップの予備的実践の報告",
+      "authors": ["倉本 大資"],
+      "venue": "バーチャルリアリティ学会大会 2025",
+      "date": "2025-09",
+      "pages": "2A1-10",
+      "type": "domestic"
+    },
+    {
+      "title": "Development of the Image of University among Youth in Children’s Homes in Japan through Game-Based Interaction with University Students",
+      "authors": ["Miyu Tomori", "Daisuke Kuramoto", "Toru Fujimoto"],
+      "venue": "The International Conference for Media in Education (ICoME2025)",
+      "date": "2025-08",
+      "type": "international"
+    },
+    {
+      "title": "再帰透過光学素子を用いた立体物の空中像提示における視域拡大",
+      "authors": ["明石 穏紀", "倉本 大資", "韓 燦教", "苗村 健"],
+      "venue": "映情学技報 空間メディアコンファレンス2025",
+      "date": "2025-07-25",
+      "type": "domestic",
+      "peerReviewed": false,
+      "awards": ["Young Researcher Award"]
+    },
+    {
+      "title": "「Celebrate for ME : okuru」: 既存 VR HMD の特徴を活かした作品制作",
+      "authors": ["倉本 大資", "会田 次郎", "岡田 裕子"],
+      "venue": "バーチャルリアリティ学会大会 2024",
+      "date": "2024-09",
+      "pages": "1E2-07",
+      "type": "domestic"
+    },
+    {
+      "title": "AIR-range Plus：テーブル上を動き回る複数の空中像とのインタラクション",
+      "authors": ["余合 彩子", "倉本 大資", "韓 燦教", "苗村 健"],
+      "venue": "インタラクション2024",
+      "date": "2024-03",
+      "pages": "1C65",
+      "type": "domestic",
+      "peerReviewed": true,
+      "awards": ["インタラクティブ発表賞 (一般投票)"]
+    },
+    {
+      "title": "VRによる美術鑑賞拡張のケーススタディ ― 篠田守男彫刻のVRプレビューの制作 ―",
+      "authors": ["倉本 大資", "武田 和樹"],
+      "venue": "バーチャルリアリティ学会大会 2023",
+      "date": "2023-09",
+      "pages": "3B2-08",
+      "type": "domestic",
+      "peerReviewed": false
+    }
+  ],
+  "awards": [
+    {
+      "name": "MVE賞",
+      "title": "育てたパーソナルAIエージェントとINTERACTION 2026を歩いた実践報告",
+      "association": "電子情報通信学会 メディアエクスペリエンス・バーチャル環境基礎研究会 (MVE)",
+      "date": "2026-06",
+      "url": "https://www.ieice.org/~mve/award.html"
+    },
+    {
+      "name": "インタラクティブ発表賞 (PC推薦)",
+      "title": "LeVITable: 空中立体結像システムにおけるライティングインタラクション",
+      "association": "情報処理学会インタラクション2026",
+      "date": "2026-03"
+    },
+    {
+      "name": "インタラクティブ発表賞 (一般投票)",
+      "title": "LeVITable: 空中立体結像システムにおけるライティングインタラクション",
+      "association": "情報処理学会インタラクション2026",
+      "date": "2026-03"
+    },
+    {
+      "name": "Young Researcher Award",
+      "title": "再帰透過光学素子を用いた立体物の空中像提示における視域拡大",
+      "association": "空間メディアコンファレンス（SMC）2025",
+      "date": "2025-07"
+    },
+    {
+      "name": "インタラクティブ発表賞 (一般投票)",
+      "title": "AIR-range Plus：テーブル上を動き回る複数の空中像とのインタラクション",
+      "association": "情報処理学会インタラクション2024",
+      "date": "2024-03"
+    }
+  ],
+  "memberships": [
+    {
+      "name": "情報処理学会",
+      "since": "2024-02"
+    },
+    {
+      "name": "日本バーチャルリアリティ学会",
+      "since": "2023-06"
+    }
+  ]
+}
