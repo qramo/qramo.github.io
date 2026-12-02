@@ -21,6 +21,7 @@ export interface Award {
   title: string;
   association: string;
   date: string;
+  firstAuthor?: boolean;
   url?: string;
 }
 

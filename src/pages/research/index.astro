@@ -31,6 +31,9 @@ const { memberships, researchmapUrl } = researchData;
 
   <section id="publications" class="research-section">
     <h2>Publications</h2>
+    <p class="section-note">
+      <span class="first-author-underline">下線</span>は第一著者としての発表
+    </p>
     {publicationsByYear.map(({ year, items }) => (
       <div class="year-group">
         <h3 class="year-heading">{year}</h3>
@@ -52,7 +55,13 @@ const { memberships, researchmapUrl } = researchData;
                   {pub.authors.map((author, index) => (
                     <>
                       {index > 0 && ', '}
-                      {isSelfAuthor(author) ? <strong>{author}</strong> : author}
+                      {isSelfAuthor(author) ? (
+                        <strong class={index === 0 ? 'first-author-underline' : undefined}>
+                          {author}
+                        </strong>
+                      ) : (
+                        author
+                      )}
                     </>
                   ))}
                 </div>
@@ -87,6 +96,9 @@ const { memberships, researchmapUrl } = researchData;
   {awards.length > 0 && (
     <section id="awards" class="research-section">
       <h2>Awards</h2>
+      <p class="section-note">
+        <span class="first-author-underline">下線</span>は第一著者としての受賞
+      </p>
       <ul class="award-list">
         {awards.map((award) => (
           <li class="award-item">
@@ -94,11 +106,18 @@ const { memberships, researchmapUrl } = researchData;
             <div class="award-body">
               <div class="award-name">
                 {award.url ? (
-                  <a href={award.url} target="_blank" rel="noopener noreferrer">
+                  <a
+                    href={award.url}
+                    class={award.firstAuthor ? 'first-author-underline' : undefined}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     {award.name}
                   </a>
                 ) : (
-                  award.name
+                  <span class={award.firstAuthor ? 'first-author-underline' : undefined}>
+                    {award.name}
+                  </span>
                 )}
               </div>
               <div class="award-meta">
@@ -160,6 +179,19 @@ const { memberships, researchmapUrl } = researchData;
     margin: 0 0 1.25rem;
     padding-bottom: 0.4rem;
     border-bottom: 1px solid var(--color-border);
+  }
+
+  .section-note {
+    font-size: 0.84rem;
+    color: var(--color-muted);
+    margin: -0.6rem 0 1.25rem;
+  }
+
+  .first-author-underline {
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.22em;
   }
 
   .year-group {
